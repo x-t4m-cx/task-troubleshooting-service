@@ -96,8 +96,11 @@ docker compose up
 
 ## Скриншоты Grafana
 
-- `docs/screenshots/dashboard.png`
-- `docs/screenshots/custom-dashboard.png`
+### Основной дашборд
+![Основной дашборд Grafana](docs/screenshots/dashboard.png)
+
+### Пользовательский дашборд
+![Пользовательский дашборд Grafana](docs/screenshots/custom-dashboard.png)
 
 ## Снятие дампов
 
